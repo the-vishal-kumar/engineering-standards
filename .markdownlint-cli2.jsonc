@@ -7,7 +7,9 @@
     // PR and issue templates start at level 2 on purpose.
     "MD041": false,
     // Repeated headings are fine in different sections (e.g. per-scenario steps).
-    "MD024": { "siblings_only": true }
+    "MD024": { "siblings_only": true },
+    // The README's About card is an HTML table: GitHub Markdown has no other way to lay out a photo beside text.
+    "MD033": { "allowed_elements": ["table", "tr", "td", "a", "img", "strong", "br", "sub", "p"] }
   },
   "ignores": ["**/node_modules/**"]
 }
